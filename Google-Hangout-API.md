@@ -27,3 +27,8 @@ onStateChanged.add(
 )
 
 
+Adds a callback to be called when a new version of the shared state object is received from the server. The parameter to the callback is a StateChangedEvent.
+Note that the callback will be called for changes in the shared state which result from submitDelta calls made from this participant's app.
+See also: gapi.hangout.data.clearValue, gapi.hangout.data.setValue, gapi.hangout.data.submitDelta
+callback : function(StateChangedEvent)
+The callback to add.
